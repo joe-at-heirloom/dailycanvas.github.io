@@ -181,6 +181,7 @@ PERIODS = [
               ("Who are the most famous Realist painters?", "Gustave Courbet, Jean-François Millet, Honoré Daumier, Rosa Bonheur and Camille Corot in France, and Winslow Homer and Thomas Eakins in the United States."),
               ("What is the most famous Realist painting?", "Jean-François Millet's The Gleaners (1857) and Gustave Courbet's A Burial at Ornans (1849–50), both at the Musée d'Orsay in Paris.")]),
     dict(slug="impressionism", title="Impressionism: Impressionist Paintings, Painters and How to Recognize It",
+         atlas_url="https://world.thepeninsularcompany.com/app?year=1874&view=flat&layer=artists&movement=aat%3A300021503",
          h1="Impressionism: the paintings, the painters and how to recognize it", works_label="Impressionist paintings",
          lede="Impressionism is the movement of French painters, led by Claude Monet, Pierre-Auguste Renoir, Edgar Degas, Camille Pissarro and Berthe Morisot, who from the 1860s painted quickly, often outdoors, in visible strokes of bright color to capture light and modern life.",
          history=["Impressionism began in Paris in the 1860s among young painters who met in Charles Gleyre's studio and the cafés of the Batignolles: Claude Monet, Pierre-Auguste Renoir, Alfred Sisley and Frédéric Bazille, joined by Camille Pissarro, Edgar Degas, Paul Cézanne and Berthe Morisot. The official Salon kept rejecting their work.",

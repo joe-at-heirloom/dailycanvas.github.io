@@ -1417,6 +1417,10 @@ def period_html(pd, cat, works):
             return f'\n        <div><dt>{label}</dt><dd><a href="{movement_href(x["slug"])}">{esc(x["name"])}</a></dd></div>'
         return ""
     key_artists = ", ".join(artist_link(a.strip()) for a in m["artists"].split(","))
+    atlas_link = (
+        f'\n      <p><a href="{esc(pd["atlas_url"])}">Explore this movement on The Peninsular Atlas</a>.</p>'
+        if pd.get("atlas_url") else ""
+    )
 
     present = []
     for _, disp in works:
@@ -1456,7 +1460,7 @@ def period_html(pd, cat, works):
 
     <section class="band">
       <h2>History</h2>
-{history}
+{history}{atlas_link}
     </section>
 
     <section class="band">
